@@ -1,0 +1,48 @@
+.register-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f2f7ff;
+}
+
+.register-box {
+  width: 350px;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 15px gray;
+  text-align: center;
+}
+
+.register-box h2 {
+  color: #1976d2;
+}
+
+.register-box input {
+  width: 90%;
+  padding: 12px;
+  margin: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.register-box button {
+  width: 95%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.register-box button:hover {
+  background: #125aa0;
+}
+
+.register-box a {
+  color: #1976d2;
+  text-decoration: none;
+}
