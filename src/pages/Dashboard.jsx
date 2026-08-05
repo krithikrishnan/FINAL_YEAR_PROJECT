@@ -86,7 +86,7 @@ function Dashboard() {
 
               <tr>
                 <td>P-1042</td>
-                <td>Rahul Sharma</td>
+                <td>Keerthi</td>
                 <td>68</td>
                 <td>Epilepsy</td>
                 <td>92%</td>
@@ -98,7 +98,7 @@ function Dashboard() {
 
               <tr>
                 <td>P-1038</td>
-                <td>Priya Patel</td>
+                <td>Mahara Jothi</td>
                 <td>45</td>
                 <td>Migraine</td>
                 <td>65%</td>
